@@ -16,42 +16,60 @@ export default async function AboutPage() {
   const about = await getAboutContent();
   return (
     <>
-      <PageHero eyebrow="About us" title={about.headline} />
+      <PageHero
+        eyebrow="About us"
+        title={about.headline}
+        description={about.tagline}
+      />
 
-      <section className="section" aria-labelledby="story-title">
-        <div className="container prose">
-          <h2 className="visually-hidden" id="story-title">Our story</h2>
+      <section className="section about-intro" aria-label="About B2B Sports Club">
+        <div className="container about-intro__grid">
           {about.intro.map((p) => (
-            <p key={p}>{p}</p>
+            <p className="about-copy" key={p}>{p}</p>
           ))}
-          <blockquote className="prose__quote">{about.mission}</blockquote>
         </div>
       </section>
 
-      <section className="scoreboard" aria-label="Club in numbers">
+      <section className="section about-story" aria-labelledby="story-title">
         <div className="container">
-          <dl className="scoreboard__grid scoreboard__grid--3">
-            {about.stats.map((s) => (
-              <div className="scoreboard__cell" key={s.label}>
-                <dt className="scoreboard__label">{s.label.toUpperCase()}</dt>
-                <dd className="scoreboard__value">{s.value}</dd>
-              </div>
-            ))}
-          </dl>
+          <SectionHeading id="story-title" title={about.story.title} />
+          <div className="about-story__copy">
+            {about.story.paragraphs.map((p) => <p className="about-copy" key={p}>{p}</p>)}
+          </div>
         </div>
       </section>
 
-      <section className="section" aria-labelledby="values-title">
+      <section className="section about-leadership" aria-labelledby="leadership-title">
         <div className="container">
-          <SectionHeading id="values-title" title="WHAT WE STAND FOR" />
+          <SectionHeading id="leadership-title" title={about.leadership.title} />
+          <div className="about-story__copy">
+            {about.leadership.paragraphs.map((p) => <p className="about-copy" key={p}>{p}</p>)}
+          </div>
+          <p className="about-leadership__closing gradient-text">{about.leadership.closing}</p>
+        </div>
+      </section>
+
+      <section className="section" aria-label="Our vision and mission">
+        <div className="container grid grid--2 about-pillars">
+          <article className="feature about-pillar">
+            <span className="eyebrow">Our vision</span>
+            <p>{about.vision}</p>
+          </article>
+          <article className="feature about-pillar">
+            <span className="eyebrow">Our mission</span>
+            <p>{about.mission}</p>
+          </article>
+        </div>
+      </section>
+
+      <section className="section about-reasons" aria-labelledby="reasons-title">
+        <div className="container">
+          <SectionHeading id="reasons-title" title={about.reasonsTitle} />
           <ul className="grid grid--3 list-reset">
-            {about.values.map((v) => (
-              <li className="feature" key={v.title}>
-                <div className="broadcast__icon">
-                  <Icon name={v.icon} />
-                </div>
-                <h3>{v.title}</h3>
-                <p>{v.description}</p>
+            {about.reasons.map((reason) => (
+              <li className="feature about-reason" key={reason.text}>
+                <div className="broadcast__icon"><Icon name={reason.icon} /></div>
+                <h3>{reason.text}</h3>
               </li>
             ))}
           </ul>
@@ -59,8 +77,10 @@ export default async function AboutPage() {
       </section>
 
       <CtaBanner
-        title="Join the brotherhood."
-        body="Bring your team and write the next chapter with us."
+        title={about.join.title}
+        body={`${about.join.paragraphs[0]} ${about.join.closing}`}
+        href="/contact"
+        label="Connect with us"
       />
     </>
   );

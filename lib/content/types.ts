@@ -118,10 +118,26 @@ export interface HomeContent {
 
 export interface AboutContent {
   headline: string;
+  tagline: string;
   intro: string[];
+  story: {
+    title: string;
+    paragraphs: string[];
+  };
+  leadership: {
+    title: string;
+    paragraphs: string[];
+    closing: string;
+  };
+  vision: string;
   mission: string;
-  values: Feature[];
-  stats: { label: string; value: string }[];
+  reasonsTitle: string;
+  reasons: { text: string; icon: IconName }[];
+  join: {
+    title: string;
+    paragraphs: string[];
+    closing: string;
+  };
 }
 
 /** Home page storytelling content (hero + six sections). */

@@ -78,35 +78,55 @@ export const homeContent: HomeContent = {
 };
 
 export const aboutContent: AboutContent = {
-  headline: "Built by players, for players.",
+  headline: "More Than Sports. A Brotherhood Built Through Competition.",
+  tagline: "Where Passion Meets Play. Where Competition Builds Connections.",
   intro: [
-    "B2B Sports Club started with a simple idea: friends who play together should be able to compete together on a stage that feels professional.",
-    "From auction night to the final ball, we run every tournament like a broadcast event — with real stakes, real rivalries and memories that last long after the trophy is lifted.",
+    "At B2B Sports Club, we believe sports have the power to bring people together, build meaningful connections and create memories that last a lifetime.",
+    "We are a growing sports community and tournament organising platform based in Mumbai, bringing together players, teams, sports enthusiasts and passionate individuals through professionally organised sporting events.",
+    "From competitive turf cricket tournaments to badminton, pickleball and other sporting activities, our goal is to create opportunities for people to participate, compete, connect and celebrate the spirit of sports.",
+    "For us, every tournament is more than a competition. It's an opportunity to build friendships, showcase talent, challenge limits and strengthen a community united by one passion.",
   ],
+  story: {
+    title: "Our Story – The Passion Behind B2B",
+    paragraphs: [
+      "B2B Sports Club was born from a shared passion for sports and a common vision of bringing people together through competition.",
+      "What started as an idea among four passionate individuals evolved into an initiative to build a stronger and more connected sporting community across Mumbai.",
+      "With a commitment to organising engaging tournaments and creating memorable sporting experiences, we began building a platform where players and teams could come together, compete with confidence and experience the true excitement of organised sports.",
+      "Over time, our focus has grown beyond the playing field. We aim to create an ecosystem that connects players, team owners, sponsors, organisers and sports enthusiasts under one community.",
+      "From tournament planning and team registrations to player auctions, match-day experiences and championship celebrations, we strive to make every sporting event meaningful.",
+      "Our journey is driven by passion. Our growth is powered by community. And our identity is built on brotherhood.",
+    ],
+  },
+  leadership: {
+    title: "Four Leaders. One Vision. One Brotherhood.",
+    paragraphs: [
+      "Every strong community begins with people who believe in something bigger than themselves.",
+      "B2B Sports Club is driven by four passionate leaders who came together with one common vision – to build a sporting community where passion meets opportunity and competition creates connections.",
+      "Each leader brings a unique perspective, commitment and energy towards growing the organisation, strengthening the community and delivering sporting experiences that people remember.",
+      "Together, they lead the vision, drive the execution and continue to build B2B into a recognised sports community and tournament organising platform.",
+    ],
+    closing: "Four Leaders. One Dream. One Community. Infinite Possibilities.",
+  },
+  vision:
+    "To build one of India’s most engaging and recognised sports communities, creating opportunities for people to connect, compete and grow through sports.",
   mission:
-    "To grow a community of sportspeople through well-run, high-energy tournaments that reward skill, teamwork and brotherhood.",
-  values: [
-    {
-      title: "Brotherhood",
-      description: "Rivals on the pitch, family off it.",
-      icon: "heart",
-    },
-    {
-      title: "Fair play",
-      description: "Transparent rules, balanced teams, respect for the game.",
-      icon: "shield",
-    },
-    {
-      title: "Excellence",
-      description: "Professional organisation, coverage and presentation.",
-      icon: "medal",
-    },
+    "To make organised sports more accessible, engaging and memorable by bringing together players, teams, businesses and sports enthusiasts through professionally managed tournaments and community-driven sporting initiatives.",
+  reasonsTitle: "Why Be a Part of B2B Sports Club?",
+  reasons: [
+    { text: "A growing and passionate sports community.", icon: "users" },
+    { text: "Professionally organised sports tournaments.", icon: "calendar" },
+    { text: "Competitive platforms for players and teams.", icon: "trophy" },
+    { text: "Engaging leagues, auctions and championship formats.", icon: "gavel" },
+    { text: "Opportunities to connect with fellow sports enthusiasts.", icon: "heart" },
+    { text: "A culture that celebrates teamwork, sportsmanship and brotherhood.", icon: "shield" },
   ],
-  stats: [
-    { label: "Chapters played", value: "2" },
-    { label: "Teams per tournament", value: "10" },
-    { label: "Prize pool", value: "₹3,50,000" },
-  ],
+  join: {
+    title: "Join the B2B Brotherhood!",
+    paragraphs: [
+      "Whether you are a player, team owner, sports enthusiast, corporate organisation or someone who simply loves the game, there is a place for you in our community.",
+    ],
+    closing: "Come be a part of the action. Experience the competition. Celebrate the brotherhood.",
+  },
 };
 
 export const tournaments: Tournament[] = [
