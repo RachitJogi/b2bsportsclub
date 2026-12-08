@@ -119,7 +119,8 @@ export interface HomeContent {
 export interface AboutContent {
   headline: string;
   tagline: string;
-  intro: string[];
+  introTitle: string;
+  introPoints: Feature[];
   story: {
     title: string;
     paragraphs: string[];

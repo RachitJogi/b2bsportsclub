@@ -41,20 +41,30 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <section className="section about-intro" aria-label="About B2B Sports Club">
+      <section className="section about-intro" aria-labelledby="intro-title">
         <div className="about-ambient about-ambient--right" aria-hidden="true" />
-        <div className="container about-intro__grid">
-          {about.intro.map((p, i) => (
-            <Reveal
-              as="p"
-              fx={i % 2 === 0 ? "left" : "right"}
-              i={i}
-              className={`about-copy about-intro__copy about-intro__copy--${i + 1}`}
-              key={p}
-            >
-              {p}
-            </Reveal>
-          ))}
+        <div className="container">
+          <Reveal className="about-intro__heading">
+            <SectionHeading id="intro-title" title={about.introTitle} />
+          </Reveal>
+          <ul className="grid grid--2 about-intro__grid list-reset">
+            {about.introPoints.map((point, i) => (
+              <Reveal
+                as="li"
+                fx="zoom"
+                i={i % 2}
+                className="feature about-intro__card"
+                key={point.title}
+              >
+                <span className="about-intro__index">{String(i + 1).padStart(2, "0")}</span>
+                <div className="broadcast__icon">
+                  <Icon name={point.icon} />
+                </div>
+                <h3>{point.title}</h3>
+                <p>{point.description}</p>
+              </Reveal>
+            ))}
+          </ul>
         </div>
       </section>
 

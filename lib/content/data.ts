@@ -80,11 +80,32 @@ export const homeContent: HomeContent = {
 export const aboutContent: AboutContent = {
   headline: "More Than Sports. A Brotherhood Built Through Competition.",
   tagline: "Where Passion Meets Play. Where Competition Builds Connections.",
-  intro: [
-    "At B2B Sports Club, we believe sports have the power to bring people together, build meaningful connections and create memories that last a lifetime.",
-    "We are a growing sports community and tournament organising platform based in Mumbai, bringing together players, teams, sports enthusiasts and passionate individuals through professionally organised sporting events.",
-    "From competitive turf cricket tournaments to badminton, pickleball and other sporting activities, our goal is to create opportunities for people to participate, compete, connect and celebrate the spirit of sports.",
-    "For us, every tournament is more than a competition. It's an opportunity to build friendships, showcase talent, challenge limits and strengthen a community united by one passion.",
+  introTitle: "Sport Brings Us Together.",
+  introPoints: [
+    {
+      title: "Sports bring us together",
+      description:
+        "At B2B Sports Club, we believe sports have the power to bring people together, build meaningful connections and create memories that last a lifetime.",
+      icon: "heart",
+    },
+    {
+      title: "A sporting community in Mumbai",
+      description:
+        "We are a growing sports community and tournament organising platform based in Mumbai, bringing together players, teams, sports enthusiasts and passionate individuals through professionally organised sporting events.",
+      icon: "users",
+    },
+    {
+      title: "More ways to play",
+      description:
+        "From competitive turf cricket tournaments to badminton, pickleball and other sporting activities, our goal is to create opportunities for people to participate, compete, connect and celebrate the spirit of sports.",
+      icon: "trophy",
+    },
+    {
+      title: "More than competition",
+      description:
+        "For us, every tournament is more than a competition. It's an opportunity to build friendships, showcase talent, challenge limits and strengthen a community united by one passion.",
+      icon: "zap",
+    },
   ],
   story: {
     title: "Our Story – The Passion Behind B2B",

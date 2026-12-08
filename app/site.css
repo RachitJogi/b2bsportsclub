@@ -523,10 +523,19 @@ button:focus-visible {
   background: radial-gradient(ellipse at 50% 0%, rgba(200, 31, 61, 0.11), transparent 65%);
 }
 
+.about-intro__heading {
+  display: block;
+  text-align: center;
+}
+
+.about-intro__heading .section-heading {
+  max-width: 24ch;
+  margin: 0 auto;
+  text-wrap: balance;
+}
+
 .about-intro__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px 48px;
+  margin-top: 48px;
 }
 
 .about-copy {
@@ -535,20 +544,52 @@ button:focus-visible {
   line-height: 1.8;
 }
 
-.about-intro__copy {
-  padding: 22px 24px;
-  border-left: 2px solid var(--red-mid);
-  background: linear-gradient(110deg, rgba(237, 49, 48, 0.055), transparent 70%);
+.about-intro__card {
+  position: relative;
+  min-height: 260px;
+  overflow: hidden;
+  background: linear-gradient(145deg, rgba(237, 49, 48, 0.09), rgba(18, 23, 47, 0.84) 54%);
 }
 
-.about-intro__copy--1 {
-  grid-column: 1 / -1;
-  max-width: 850px;
-  margin: 0 auto;
-  border-left: 0;
-  border-bottom: 2px solid var(--red-mid);
-  text-align: center;
-  font-size: clamp(1.15rem, 2vw, 1.4rem);
+.about-intro__card::after {
+  position: absolute;
+  right: -62px;
+  bottom: -92px;
+  width: 210px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(237, 49, 48, 0.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(237, 49, 48, 0.025), 0 0 0 46px rgba(237, 49, 48, 0.02);
+  content: "";
+  pointer-events: none;
+}
+
+.about-intro__card h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 22ch;
+  margin: 0 0 12px;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.about-intro__card p {
+  position: relative;
+  z-index: 1;
+  max-width: 58ch;
+  color: var(--white-dim);
+  font-size: 0.98rem;
+}
+
+.about-intro__index {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  color: rgba(255, 255, 255, 0.08);
+  font-family: var(--font-display), sans-serif;
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 1;
 }
 
 .about-story {
@@ -915,10 +956,6 @@ button:focus-visible {
     grid-template-columns: 1fr;
   }
 
-  .about-intro__grid {
-    gap: 22px;
-  }
-
   .about-leadership__copy {
     max-width: 760px;
     margin-right: auto;
@@ -941,10 +978,6 @@ button:focus-visible {
 
   .page-hero {
     padding: 64px 0 48px;
-  }
-
-  .about-intro__grid {
-    grid-template-columns: 1fr;
   }
 
   .about-hero {
