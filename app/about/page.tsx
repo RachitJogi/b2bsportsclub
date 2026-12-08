@@ -6,7 +6,6 @@ import { getAboutContent } from "@/lib/content";
 import { pageMetadata } from "@/lib/site";
 import Image from "next/image";
 import logoMark from "@/public/logo-mark.png";
-import heroBanner from "@/public/turf-hero-banner.png";
 
 export const metadata = pageMetadata({
   title: "About us",
@@ -21,7 +20,6 @@ export default async function AboutPage() {
     <div className="about-page">
       <section className="about-hero" aria-labelledby="about-title">
         <div className="about-hero__art" aria-hidden="true">
-          <Image src={heroBanner} alt="" fill priority sizes="100vw" />
           <div className="about-hero__vignette" />
           <div className="about-hero__orb about-hero__orb--one" />
           <div className="about-hero__orb about-hero__orb--two" />

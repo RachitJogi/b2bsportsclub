@@ -407,10 +407,11 @@ button:focus-visible {
   inset: 0;
 }
 
-.about-hero__art img {
-  object-fit: cover;
-  object-position: center 48%;
-  filter: saturate(0.82);
+.about-hero__art {
+  background:
+    radial-gradient(ellipse at 50% 74%, rgba(200, 31, 61, 0.34), transparent 48%),
+    radial-gradient(ellipse at 14% 12%, rgba(60, 13, 51, 0.46), transparent 40%),
+    linear-gradient(135deg, #0a0d22 0%, #10163f 52%, #3c0d33 100%);
 }
 
 .about-hero__vignette {
@@ -1077,14 +1078,5 @@ button:focus-visible {
       to { translate: 0 calc(var(--drift, 1) * 110px); scale: 1.12; }
     }
 
-    .about-hero__art img {
-      animation: about-hero-parallax linear both;
-      animation-timeline: scroll(root);
-      animation-range: 0 80vh;
-    }
-
-    @keyframes about-hero-parallax {
-      to { transform: scale(1.12) translateY(4%); }
-    }
   }
 }
