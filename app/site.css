@@ -617,80 +617,22 @@ button:focus-visible {
 }
 
 .about-leadership__layout {
-  display: grid;
-  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
-  gap: clamp(40px, 8vw, 100px);
-  align-items: center;
-}
-
-.about-leadership__visual {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: min(100%, 390px);
-  aspect-ratio: 1;
-  justify-self: center;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(237, 49, 48, 0.19), rgba(60, 13, 51, 0.1) 42%, transparent 70%);
-}
-
-.about-leadership__orbit {
-  position: absolute;
-  inset: 9%;
-  border: 1px solid rgba(237, 49, 48, 0.42);
-  border-radius: 50%;
-}
-
-.about-leadership__orbit::before,
-.about-leadership__orbit::after {
-  position: absolute;
-  content: "";
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--red-bright);
-  box-shadow: 0 0 18px rgba(237, 49, 48, 0.8);
-}
-
-.about-leadership__orbit::before { top: 14%; left: 14%; }
-.about-leadership__orbit::after { right: 12%; bottom: 18%; background: var(--plum); }
-
-.about-leadership__orbit--inner {
-  inset: 22%;
-  border-color: rgba(255, 255, 255, 0.18);
-  border-style: dashed;
-  animation: about-orbit 28s linear infinite;
-}
-
-@keyframes about-orbit { to { transform: rotate(360deg); } }
-
-.about-leadership__count {
-  font-family: var(--font-display), sans-serif;
-  font-size: clamp(7rem, 15vw, 11rem);
-  font-weight: 800;
-  line-height: 1;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.35);
-  text-shadow: 0 0 54px rgba(200, 31, 61, 0.32);
-}
-
-.about-leadership__caption {
-  position: absolute;
-  bottom: 19%;
-  padding: 6px 14px;
-  border: 1px solid var(--ink-line);
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--white-dim);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.22em;
+  width: 100%;
 }
 
 .about-leadership__copy {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin-top: 28px;
+}
+
+.about-leadership__copy .about-copy {
+  height: 100%;
+  padding: 24px 26px;
+  border: 1px solid var(--ink-line);
+  border-radius: var(--radius-m);
+  background: linear-gradient(145deg, rgba(237, 49, 48, 0.07), rgba(18, 23, 47, 0.72));
 }
 
 .about-leadership__closing {
@@ -970,14 +912,6 @@ button:focus-visible {
     gap: 22px;
   }
 
-  .about-leadership__layout {
-    grid-template-columns: 1fr;
-  }
-
-  .about-leadership__visual {
-    width: min(72vw, 320px);
-  }
-
   .about-leadership__content .section-heading {
     text-align: center;
   }
@@ -1020,6 +954,10 @@ button:focus-visible {
   }
 
   .about-story__copy {
+    grid-template-columns: 1fr;
+  }
+
+  .about-leadership__copy {
     grid-template-columns: 1fr;
   }
 

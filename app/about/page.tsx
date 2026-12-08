@@ -84,12 +84,6 @@ export default async function AboutPage() {
       <section className="section about-leadership" aria-labelledby="leadership-title">
         <div className="about-ambient about-ambient--center" aria-hidden="true" />
         <div className="container about-leadership__layout">
-          <div className="about-leadership__visual" aria-hidden="true">
-            <span className="about-leadership__orbit about-leadership__orbit--outer" />
-            <span className="about-leadership__orbit about-leadership__orbit--inner" />
-            <span className="about-leadership__count">04</span>
-            <span className="about-leadership__caption">ONE VISION</span>
-          </div>
           <div className="about-leadership__content">
             <Reveal fx="right">
               <SectionHeading id="leadership-title" title={about.leadership.title} />
