@@ -610,6 +610,7 @@ button:focus-visible {
   font-size: clamp(1.25rem, 3vw, 1.8rem);
   font-weight: 800;
   line-height: 1.25;
+  text-align: center;
 }
 
 .about-leadership {
@@ -618,6 +619,10 @@ button:focus-visible {
 
 .about-leadership__layout {
   width: 100%;
+}
+
+.about-leadership__content .section-heading {
+  text-align: center;
 }
 
 .about-leadership__copy {
@@ -637,6 +642,8 @@ button:focus-visible {
 
 .about-leadership__closing {
   max-width: 30ch;
+  margin-right: auto;
+  margin-left: auto;
 }
 
 .about-pillars {
@@ -912,21 +919,12 @@ button:focus-visible {
     gap: 22px;
   }
 
-  .about-leadership__content .section-heading {
-    text-align: center;
-  }
-
   .about-leadership__copy {
     max-width: 760px;
     margin-right: auto;
     margin-left: auto;
   }
 
-  .about-leadership__closing {
-    margin-right: auto;
-    margin-left: auto;
-    text-align: center;
-  }
 }
 
 @media (max-width: 560px) {
