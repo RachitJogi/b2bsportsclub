@@ -56,7 +56,6 @@ export default async function AboutPage() {
                 className="feature about-intro__card"
                 key={point.title}
               >
-                <span className="about-intro__index">{String(i + 1).padStart(2, "0")}</span>
                 <div className="broadcast__icon">
                   <Icon name={point.icon} />
                 </div>
@@ -83,7 +82,6 @@ export default async function AboutPage() {
                 className="about-story__step"
                 key={p}
               >
-                <span className="about-story__number">{String(i + 1).padStart(2, "0")}</span>
                 <p className="about-copy">{p}</p>
               </Reveal>
             ))}
@@ -146,10 +144,9 @@ export default async function AboutPage() {
                 className="feature about-reason"
                 key={reason.text}
               >
-                <span className="about-reason__index">{String(i + 1).padStart(2, "0")}</span>
-                <div className="broadcast__icon">
+                <span className="about-reason__watermark" aria-hidden="true">
                   <Icon name={reason.icon} />
-                </div>
+                </span>
                 <h3>{reason.text}</h3>
               </Reveal>
             ))}
